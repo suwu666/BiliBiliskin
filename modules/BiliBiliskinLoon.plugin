@@ -1,9 +1,8 @@
 #!name=📺 BiliBili: 👘 Modified
 #!desc=哔哩哔哩：👘 皮肤
-#!openUrl=http://boxjs.com/#/app/BiliBili.clydetime.sub
 #!author=xunfengz
 #!icon=https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/blockAds.plugin
+#!raw-url=https://raw.githubusercontent.com/suwu666/BiliBiliskin/refs/heads/main/modules/BiliBiliskinLoon.plugin
 #!category= 寻风自用
 
 [Script]
@@ -15,3 +14,4 @@ http-response ^https:\/\/api\.bilibili\.com\/x\/vip\/(web\/vip_center\/combine|p
 hostname = app.bilibili.com, api.bilibili.com
 
 h2 = true
+
