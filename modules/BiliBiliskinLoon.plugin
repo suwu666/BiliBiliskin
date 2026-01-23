@@ -1,5 +1,6 @@
 #!name=📺 BiliBili: 👘 Modified
-#!desc=哔哩哔哩：👘 皮肤
+#!desc=哔哩哔哩：👘 皮肤（仓库可修改）
+#!openUrl=http://boxjs.com/#/app/BiliBili.clydetime.sub
 #!author=xunfengz
 #!icon=https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png
 #!raw-url=https://raw.githubusercontent.com/suwu666/BiliBiliskin/refs/heads/main/modules/BiliBiliskinLoon.plugin
@@ -14,4 +15,5 @@ http-response ^https:\/\/api\.bilibili\.com\/x\/vip\/(web\/vip_center\/combine|p
 hostname = app.bilibili.com, api.bilibili.com
 
 h2 = true
+
 
