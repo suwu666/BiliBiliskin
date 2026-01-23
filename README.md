@@ -1,4 +1,4 @@
-# BiliBili Daily Bonus AND BiliBili Modified
+# BiliBili Modified（来源于ClydeTime大佬，修改为自用，侵权删）
 ---
 B站皮肤 需配合boxjs使用(受脚本大小影响,爱好者可提供皮肤名,酌情考虑添加)
 
