@@ -21,7 +21,7 @@
 		"Skin":
 		{
 			"user_equip":
-			[{"id":54191，
+			[{"id":54191,
 				"name":"萤舞沉眠",
 				"preview":"https://i0.hdslb.com/bfs/garb/item/6b20f47e85aef3d95c83970fd2d561c26589ac9a.jpg",
 				"ver":1687151539,
@@ -71,7 +71,7 @@
 					"preview": "https://i0.hdslb.com/bfs/garb/item/51b5a4e7147c4fdcad1bb349e0b6ecd2ba6a82a6.jpg",
 					"ver": 1625571046,
 					"package_url": "https://i0.hdslb.com/bfs/garb/zip/14e2f377e601481e2befab34e0773c81886b7232.zip",
-					"package_md5": "e10f4ff37f3d964c6ecb3f8f2c8434c9"，
+					"package_md5": "e10f4ff37f3d964c6ecb3f8f2c8434c9",
 					"data":
 					{
 						"color_mode": "dark",
@@ -84,13 +84,13 @@
 						"tail_icon_ani_mode": "once",
 						"head_myself_mp4_play": "once",
 						"pub_btn_shade_color_top": "#40b7bb",
-						"pub_btn_shade_color_bottom": "#8edfe3"，
+						"pub_btn_shade_color_bottom": "#8edfe3",
 						"pub_btn_plus_color": "#4c4975",
 						"tail_icon_mode": "img"
 					}
 				},
 				{
-					"id": 4124，
+					"id": 4124,
 					"name": "良辰美景·不问天",
 					"preview": "https://i0.hdslb.com/bfs/garb/item/844860e8970ab045a4fd8e5c0923c902df25062f.jpg",
 					"ver": 1625040105,
@@ -818,6 +818,7 @@
 		}
 	}
 }
+
 
 
 
