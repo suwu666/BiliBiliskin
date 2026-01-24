@@ -90,8 +90,8 @@ const DataBase = {
 									if (Settings?.Private?.coin) {
 										data.coins = Settings.Private.coin;
 									}
-									if (Settings?.Private.bcoin) {
-										data.bcoin = Settings.Private.bcoin;
+									if (设置?.Private.bcoin) {
+										data。bcoin = Settings.Private.bcoin;
 									}
 									if (Settings?.Private.level) {
 										data.level = Settings.Private.level;
@@ -125,7 +125,7 @@ const DataBase = {
 											tv_vip_pay_type: 0
 										}
 									}
-									body.data = data;
+									body。data = data;
 									break;
 								case "x/v2/account/mine": // 我的页
 									if (Settings?.Private?.coin) {
@@ -150,8 +150,8 @@ const DataBase = {
 											top_level_flash:
 													{icon: "https://i0.hdslb.com/bfs/activity-plat/static/20220818/367d27000e27de458c114d7ca4ded948/t5iD0zNIbM.webp"}
 										};
-										delete data.vip_section_v2;
-										delete data.vip_section;
+										delete data。vip_section_v2;
+										delete data。vip_section;
 										data.vip = {
 											status: 1,
 											avatar_subscript: 1,
@@ -276,7 +276,7 @@ const DataBase = {
 											tv_text: "",
 											surplus_seconds: 0,
 											tv_surplus_seconds: 0,
-											type: 0,
+											输入: 0,
 											can_close: false,
 											text: ""
 										},
@@ -567,4 +567,5 @@ function Env(t,e){class s{constructor(t){this.env=t}send(t,e="GET"){t="string"==
 function getENV(key,names,database){let BoxJs=$.getjson(key,database),Argument={};if("undefined"!=typeof $argument&&Boolean($argument)){let arg=Object.fromEntries($argument.split("&").map((item=>item.split("="))));for(let item in arg)setPath(Argument,item,arg[item])}const Store={Settings:database?.Default?.Settings||{},Configs:database?.Default?.Configs||{},Caches:{}};Array.isArray(names)||(names=[names]);for(let name of names)Store.Settings={...Store.Settings,...database?.[name]?.Settings,...BoxJs?.[name]?.Settings,...Argument},Store.Configs={...Store.Configs,...database?.[name]?.Configs},BoxJs?.[name]?.Caches&&"string"==typeof BoxJs?.[name]?.Caches&&(BoxJs[name].Caches=JSON.parse(BoxJs?.[name]?.Caches)),Store.Caches={...Store.Caches,...BoxJs?.[name]?.Caches};return function traverseObject(o,c){for(var t in o){var n=o[t];o[t]="object"==typeof n&&null!==n?traverseObject(n,c):c(t,n)}return o}(Store.Settings,((key,value)=>("true"===value||"false"===value?value=JSON.parse(value):"string"==typeof value&&(value?.includes(",")?value=value.split(","):value&&!isNaN(value)&&(value=parseInt(value,10))),value))),Store;function setPath(object,path,value){path.split(".").reduce(((o,p,i)=>o[p]=path.split(".").length===++i?value:o[p]||{}),object)}}
 
 // https://github.com/VirgilClyne/GetSomeFries/blob/main/function/URL/URLs.embedded.min.js
+
 function URLs(t){return new class{constructor(t=[]){this.name="URL v1.2.2",this.opts=t,this.json={scheme:"",host:"",path:"",type:"",query:{}}}parse(t){let s=t.match(/(?:(?<scheme>.+):\/\/(?<host>[^/]+))?\/?(?<path>[^?]+)?\??(?<query>[^?]+)?/)?.groups??null;return s?.path?s.paths=s?.path?.split("/"):s.path="",s?.paths&&(s.type=s?.paths?.[s?.paths?.length-1]?.split(".")?.[1]),s?.query&&(s.query=Object.fromEntries(s.query.split("&").map((t=>t.split("="))))),s}stringify(t=this.json){let s="";return t?.scheme&&t?.host&&(s+=t.scheme+"://"+t.host),t?.path&&(s+=t?.host?"/"+t.path:t.path),t?.query&&(s+="?"+Object.entries(t.query).map((t=>t.join("="))).join("&")),s}}(t)}
