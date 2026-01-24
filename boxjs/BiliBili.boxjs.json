@@ -11,7 +11,7 @@
 			"id": "BiliBili.Modified.Setting",
 			"name": "📺 BiliBili: 👘 Modified ",
 			"author": "@xunfengz",
-			"script": "https://raw.githubusercontent.com/ClydeTime/BiliBili/main/js/BiliBili.Modified.response.js",
+			"script": "https://raw.githubusercontent.com/suwu666/BiliBiliskin/refs/heads/main/js/BiliBili.Modified.response.js",
 			"icons":
 			[
 				"https://raw.githubusercontent.com/ClydeTime/BiliBili/main/database/icon_Avatar.png",
@@ -77,7 +77,7 @@
 						{
 							"key": "34814",
 							"label": "嘉然个性装扮2.0(2)"
-						},
+						}，
 						{
 							"key": "38342",
 							"label": "萌节六周年装扮"
@@ -89,7 +89,7 @@
 						{
 							"key": "49390",
 							"label": "提摩西小队第二弹"
-						},
+						}，
 						{
 							"key": "50107",
 							"label": "灰原哀"
@@ -103,7 +103,7 @@
 							"label": "有兽焉"
 						},
 						{
-							"key": "50874",
+							"key": "50874"，
 							"label": "樱花未来"
 						},
 						{
@@ -209,7 +209,7 @@
 						{
 							"key": "1680172285001",
 							"label": "豆豆摇头晃脑"
-						},
+						}，
 						{
 							"key": "1680280135001",
 							"label": "幻想乡的日常 第1弹"
@@ -263,3 +263,4 @@
 	]
 
 }
+
