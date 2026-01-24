@@ -4,7 +4,7 @@
 		"Switch": true,
 		"Skin":
 		{
-			"user_equip": 1682863365001,
+			"user_equip": 54191,
 			"load_equip": 32263
 		},
 		"Private":{
@@ -71,7 +71,7 @@
 					"preview": "https://i0.hdslb.com/bfs/garb/item/51b5a4e7147c4fdcad1bb349e0b6ecd2ba6a82a6.jpg",
 					"ver": 1625571046,
 					"package_url": "https://i0.hdslb.com/bfs/garb/zip/14e2f377e601481e2befab34e0773c81886b7232.zip",
-					"package_md5": "e10f4ff37f3d964c6ecb3f8f2c8434c9",
+					"package_md5": "e10f4ff37f3d964c6ecb3f8f2c8434c9"，
 					"data":
 					{
 						"color_mode": "dark",
@@ -90,7 +90,7 @@
 					}
 				},
 				{
-					"id": 4124,
+					"id": 4124，
 					"name": "良辰美景·不问天",
 					"preview": "https://i0.hdslb.com/bfs/garb/item/844860e8970ab045a4fd8e5c0923c902df25062f.jpg",
 					"ver": 1625040105,
@@ -404,30 +404,30 @@
 					"id": 59580,
 					"name": "创作之翼个性主题",
 					"preview": "https://i0.hdslb.com/bfs/garb/item/320186e70545079eb0f2bce7bea02dca9da4d7f2.png",
-					"ver": 1695098318,
+					"ver": 1695098318，
 					"package_url": "https://i0.hdslb.com/bfs/garb/zip/23362a35bfdcc5f3e556689045c632c8bb126bb3.zip",
 					"package_md5": "155279760465acbe213d21b6e4382ad3",
 					"data":
 					{
 						"color_mode": "dark",
 						"color": "#ffffff",
-						"color_second_page": "#1a7bbf",
+						"color_second_page": "#1a7bbf"，
 						"side_bg_color": "",
-						"tail_color": "#90ffee",
+						"tail_color": "#90ffee"，
 						"tail_color_selected": "#ebffe3",
-						"tail_icon_ani": true,
+						"tail_icon_ani": true，
 						"tail_icon_ani_mode": "once",
 						"head_myself_mp4_play": "loop",
-						"pub_btn_shade_color_top": "",
+						"pub_btn_shade_color_top": ""，
 						"pub_btn_shade_color_bottom": "",
 						"pub_btn_plus_color": "#6dfff9",
 						"tail_icon_mode": "img"
 					}
-				},
+				}，
 				{
 					"id": 1679479030001,
 					"name": "奶蓝梦境",
-					"preview": "https://i0.hdslb.com/bfs/garb/c8d384c60d5b32a0373f1c7544143faa79a1bcf7.jpg",
+					"preview": "https://i0.hdslb.com/bfs/garb/c8d384c60d5b32a0373f1c7544143faa79a1bcf7.jpg"，
 					"ver": 1679575410,
 					"package_url": "https://i0.hdslb.com/bfs/garb/zip/1c55154e72c4557ac1e4395d7c4e980b75a52ec9.zip",
 					"package_md5": "d06e78cc6330dec66db9c791677524af",
@@ -818,4 +818,5 @@
 		}
 	}
 }
+
 
