@@ -1,8 +1,8 @@
-#!name=网络延迟测试
+#!name=节点测速
 #!desc=手动测当前节点下行速率和延迟：3次204取中位延迟，1MB预热估速后按目标3秒选正式下载大小，速率按实际字节/实际耗时算。参数可选流量上限200/100/25MB，默认200适合500-600Mbps。测速流量走当前节点，倍率节点慎用。
 #!date=2026-12-23
 #!category=工具
 [Script]
-网络延迟测试 = type=generic, timeout=120, script-path=https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/surge/netspeed.js, argument=max_mb=200
+节点测速 = type=generic, timeout=120, script-path=https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/surge/netspeed.js, argument=max_mb=200
 [Panel]
-网络延迟测试 = script-name=网络延迟测试, title="网络延迟测试", content="点击测速", style=info
+节点测速 = script-name=节点测速, title="节点测速", content="点击测速", style=info
