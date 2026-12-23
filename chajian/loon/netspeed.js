@@ -7,14 +7,14 @@ var maxMB=200;try{if($argument&&typeof $argument==="object"&&Number($argument.ma
 if([25,100,200].indexOf(maxMB)<0)maxMB=200;
 console.log("netspeed start maxMB="+maxMB);
 var pings=[];
-get("https://cp.cloudflare.com/generate_204",15).then(function(p){pings.push(p.ms);return get("https://cp.cloudflare.com/generate_204",15);})
-.then(function(p){pings.push(p.ms);return get("https://cp.cloudflare.com/generate_204",15);})
+get("http://cp.cloudflare.com/generate_204",15000).then(function(p){pings.push(p.ms);return get("http://cp.cloudflare.com/generate_204",15000);})
+.then(function(p){pings.push(p.ms);return get("http://cp.cloudflare.com/generate_204",15000);})
 .then(function(p){pings.push(p.ms);pings.sort(function(a,b){return a-b;});var ping=pings[1];
-return get("https://speed.cloudflare.com/__down?bytes=1048576",30).then(function(warm){
+return get("https://speed.cloudflare.com/__down?bytes=1048576",30000).then(function(warm){
 var warmMBps=1/Math.max(warm.ms/1000,0.01);
 var mainMB=Math.round(Math.min(Math.max(warmMBps*3,2),maxMB-1));
 console.log("ping="+ping+" warmMBps="+warmMBps+" mainMB="+mainMB);
-return get("https://speed.cloudflare.com/__down?bytes="+(mainMB*1048576),90).then(function(r){
+return get("https://speed.cloudflare.com/__down?bytes="+(mainMB*1048576),90000).then(function(r){
 var sec=r.ms/1000,bytes=(r.body&&r.body.length)||mainMB*1048576;
 var mbps=bytes*8/sec/1000000;
 finish(mbps.toFixed(1)+" Mbps · 延迟 "+ping+" ms","下行："+mbps.toFixed(1)+" Mbps（"+(bytes/sec/1048576).toFixed(2)+" MB/s）\n延迟："+ping+" ms\n正式下载："+mainMB+" MB / "+sec.toFixed(2)+" s\n耗流量：约 "+(mainMB+1)+" MB");
