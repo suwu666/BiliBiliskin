@@ -1,0 +1,10 @@
+#!name=网络延迟测试
+#!desc=手动测当前节点下行速率和延迟：3次204取中位延迟，1MB预热估速后按目标3秒选正式下载大小，速率按实际字节/实际耗时算。插件设置里可选流量上限（默认200MB，适合500-600Mbps）。测速流量走当前节点，倍率节点慎用。
+#!date=2026-12-22
+#!category=工具
+#!loon_version=3.5.1(983)
+#!tag=测速,延迟,工具
+[Argument]
+max_mb=select,200,100,25,type=number,tag=流量上限MB,desc=默认200适合500-600Mbps；25省流量但快节点误差大
+[Script]
+generic then script("https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/loon/netspeed.js", {${max_mb}}) with tag="网络延迟测试", img_url="bolt.system", timeout=120
