@@ -1,0 +1,20 @@
+#!name=拼多多打卡
+#!desc=拼多多百亿补贴会员每日打卡 · 自动捕获CK · 每日08:18（Surge版，自改自 Loon pdddk.lpx）。需开启 MitM 并信任证书，首次打开拼多多自动捕获 CK。policy 参数为拼多多域名走的策略，默认 DIRECT，可改成配置里已有的策略组名。Surge 模块无单脚本开关，自动打卡/获取CK 随模块整体开关；改打卡时间请改下方 cronexp。
+#!arguments=policy:DIRECT
+#!arguments-desc=policy: 拼多多域名使用的策略（DIRECT 或配置中已有的策略组名）
+
+[Rule]
+DOMAIN,m.pinduoduo.net,{{{policy}}}
+DOMAIN,api.pinduoduo.com,{{{policy}}}
+DOMAIN,mobile.yangkeduo.com,{{{policy}}}
+
+[Script]
+# 每日定时打卡（原 Loon cron，08:18）
+pdddk-cron = type=cron,cronexp="18 8 * * *",wake-system=true,timeout=300,script-path=https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/loon/pdddk.js
+# 手动触发一次打卡（长按脚本运行 / 快捷指令），与定时共用同一脚本：无 $request 时走打卡逻辑
+pdddk-manual = type=generic,timeout=300,script-path=https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/loon/pdddk.js
+# 自动捕获 CK（原 Loon 三条 http-request 合并为一条，requires-body=false 只读请求头）
+pdddk-get-ck = type=http-request,pattern=^https:\/\/(m\.pinduoduo\.net\/|api\.pinduoduo\.com\/api\/|mobile\.yangkeduo\.com\/),requires-body=false,timeout=60,script-path=https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/loon/pdddk.js
+
+[MITM]
+hostname = %APPEND% m.pinduoduo.net, api.pinduoduo.com, mobile.yangkeduo.com

@@ -1,0 +1,20 @@
+#!name=Block HTTPDNS
+#!desc=屏蔽 HTTPDNS（Surge版，功能等价自改自 kelee Loon Block_HTTPDNS）。拦截常见 HTTPDNS 服务，迫使 App 回退到 Surge 的 DNS 框架解析，是去广告等模块的依赖，建议保持开启并靠前。REJECT 立即拒绝，App 快速回退，不用等超时。
+
+[Rule]
+# 通用 HTTPDNS 域名关键词（覆盖阿里/腾讯/百度/字节/快手/京东/美团/小米等多数厂商的 httpdns.*、httpsdns.*、dnsapi.* 端点）
+DOMAIN-KEYWORD,httpdns,REJECT
+DOMAIN-KEYWORD,httpsdns,REJECT
+DOMAIN-KEYWORD,http-dns,REJECT
+DOMAIN-KEYWORD,https-dns,REJECT
+DOMAIN-KEYWORD,api-dns,REJECT
+DOMAIN-KEYWORD,dnsapi,REJECT
+DOMAIN-KEYWORD,apidns,REJECT
+# 已知 HTTPDNS 精确域名（不含上方关键词的）
+DOMAIN,dns.weixin.qq.com,REJECT
+DOMAIN,dns.weixin.qq.com.cn,REJECT
+DOMAIN,doh.360.cn,REJECT
+DOMAIN,httpdns.alicdn.com,REJECT
+# 阿里 HTTPDNS 常用 IP 段（App 直连 IP 绕过域名规则时）
+IP-CIDR,203.107.1.0/24,REJECT,no-resolve
+IP-CIDR,203.107.0.0/24,REJECT,no-resolve

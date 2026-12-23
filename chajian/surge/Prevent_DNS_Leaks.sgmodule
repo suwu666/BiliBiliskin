@@ -1,0 +1,28 @@
+#!name=Prevent DNS Leaks
+#!desc=DNS 防泄漏（Surge版，功能等价自改自 kelee Loon Prevent_DNS_Leaks）。用 Surge 原生机制：hijack-dns 劫持全部 53 端口明文 DNS 到 Surge 解析器、加密 DNS(DoH) 解析、封 DoT(853) 与境外公共 DoH 端点防 App 绕过。注意：本模块会覆盖配置的 dns-server / encrypted-dns-server，关掉模块即恢复原配置。
+
+[General]
+# 劫持所有明文 DNS 查询（含 App 自带 8.8.8.8 等），统一由 Surge 解析，不走运营商/本地 DNS
+hijack-dns = *:53
+# 明文上游（仅作 DoH 不可用时的兜底，仍由 Surge 发出）
+dns-server = 223.5.5.5, 119.29.29.29
+# 加密 DNS：解析请求本身加密，不泄漏查询域名
+encrypted-dns-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
+
+[Rule]
+# DoT（DNS over TLS）绕过：直接拒绝，App 回退系统/Surge DNS
+DEST-PORT,853,REJECT
+# 境外公共 DoH 端点（App/浏览器自带安全 DNS 绕过 Surge 解析时封堵，迫使其回退）
+# 不封 doh.pub / dns.alidns.com：那是上方 Surge 自己用的加密 DNS 上游
+DOMAIN,dns.google,REJECT
+DOMAIN,cloudflare-dns.com,REJECT
+DOMAIN,mozilla.cloudflare-dns.com,REJECT
+DOMAIN,chrome.cloudflare-dns.com,REJECT
+DOMAIN,dns.quad9.net,REJECT
+DOMAIN,doh.opendns.com,REJECT
+DOMAIN-SUFFIX,dns.nextdns.io,REJECT
+DOMAIN,dns.adguard-dns.com,REJECT
+DOMAIN,doh.dns.sb,REJECT
+DOMAIN,doh.cleanbrowsing.org,REJECT
+DOMAIN,doh.mullvad.net,REJECT
+DOMAIN,dns.controld.com,REJECT

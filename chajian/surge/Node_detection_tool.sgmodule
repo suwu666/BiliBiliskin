@@ -1,0 +1,10 @@
+#!name=节点检测工具
+#!desc=节点检测（Surge版，自改自 kelee Loon Node_detection_tool）。Surge 无 Loon 长按节点测试钩子，改用信息面板：点面板刷新检测当前出口 IP/位置/ISP/Cloudflare 落地机房及 YouTube/Netflix/ChatGPT 连通性。policy 参数填策略组名（如 全球手动）则强制走该组当前节点检测，留空按配置规则走。脚本托管在本仓库 chajian/surge/Node_detection_tool.js，远程引用。
+#!arguments=policy:
+#!arguments-desc=policy: 要检测的策略组名（留空按规则走）
+
+[Panel]
+NodeDetection = title="节点检测",content="点击刷新，检测当前出口与服务连通性",icon=network,icon-color=#007AFF,script-name=node-detection
+
+[Script]
+node-detection = type=generic,timeout=30,script-path=https://raw.githubusercontent.com/suwu666/BiliBiliskin/main/chajian/surge/Node_detection_tool.js,argument=policy={{{policy}}}
